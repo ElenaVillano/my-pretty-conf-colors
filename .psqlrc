@@ -1,0 +1,11 @@
+\set PROMPT1 '(%n@%m:%>) %`date +%H:%M:%S` [%/] \n%x%\n'
+\set PROMPT2 ''
+\set PROMPT3 ''
+\pset null '¤'
+\pset linestyle 'unicode'
+\pset unicode_border_linestyle single
+\pset unicode_column_linestyle single
+\pset unicode_header_linestyle double
+\set intervalstyle to 'postgres_verbose';
+\setenv LESS '-iMFXSx4R'
+\set HISTSIZE 10000
